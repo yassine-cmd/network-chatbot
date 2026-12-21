@@ -3,7 +3,6 @@ langchain>=0.1.12
 langchain-community>=0.0.28
 langchain-core>=0.1.32
 langchain-google-genai>=2.1.2
-llama-cpp-python>=0.2.30 # For local LLM inference
 langchain-text-splitters>=0.0.1
 
 # Vector store and embeddings
@@ -16,6 +15,7 @@ langchain-huggingface
 pypdf>=4.1.0
 pdf2image>=1.17.0
 pytesseract>=0.3.10
+opencv-python-headless>=4.8.0 # cv2 in ingestion/load_pdf.py (OCR preprocessing)
 Pillow>=10.2.0
 
 # API and web interface
